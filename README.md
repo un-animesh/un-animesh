@@ -18,7 +18,7 @@
 
 ## 👋 About Me
 
-I'm **Animesh Kumar**, a 3rd-year B.Tech Electrical Engineering student at **Cambridge Institute of Technology**, Ranchi (Batch 2023–27), building on a Diploma in Electrical Engineering (81%) from **Gola Polytechnic**—where I first taught myself MATLAB and Simulink.
+I'm **Animesh Kumar**, a 3rd-year B.Tech Electrical Engineering student at **Cambridge Institute of Technology**, Ranchi (Batch 2023–27), building on a Diploma in Electrical Engineering (83%) from **Gola Polytechnic**—where I first taught myself MATLAB and Simulink.
 
 I'm an CPS Hobbyist at heart—driven by curiosity and a passion for building practical solutions. My work spans **embedded systems**, **automation**, and **renewable energy**, always focused on technology that makes a real difference.
 
