@@ -18,22 +18,40 @@
 
 ## 👋 About Me
 
-I'm **Animesh Kumar**, a 3rd-year B.Tech Electrical Engineering student at **Cambridge Institute of Technology**, Ranchi (Batch 2023–27), building on a Diploma in Electrical Engineering (83%) from **Gola Polytechnic**—where I first taught myself MATLAB and Simulink.
+I'm Animesh Kumar, a B.Tech Electrical and Electronics Engineering student at Cambridge Institute of Technology, Ranchi, with a Diploma in Electrical Engineering from Gola Polytechnic.
 
-I'm an CPS Hobbyist at heart—driven by curiosity and a passion for building practical solutions. My work spans **embedded systems**, **automation**, and **renewable energy**, always focused on technology that makes a real difference.
+I'm a Cyber-Physical Systems Developer focused on building practical systems at the intersection of Embedded systems, IoT, sensing, Renewable Energy and industrial automation.
+
+I enjoy understanding how hardware and software interact with the physical world and turning engineering concepts into working solutions. My interests also extend to control systems, renewable energy, and intelligent automation.
 
 ---
 
-## 🛠️ What I Work With
+## 🛠️ Technical Skills
 
-| Domain | Tools & Technologies |
+### 1. Hands-on Experience
+| Domain | Technologies |
 |---|---|
-| **Embedded Systems** | STM32, ESP32, Arduino, FreeRTOS, ARM Cortex-M, Embedded C |
-| **Industrial Automation** | PLC, SCADA, HMI, Ladder Logic, Siemens TIA Portal |
-| **Simulation & Modelling** | MATLAB, Simulink, Power Electronics, Control Systems |
-| **Solar & Renewable Energy** | Solar PV Design, Off-Grid/On-Grid/Hybrid Systems, TVAS |
-| **IoT & Sensors** | IoT Architecture, Cloud Integration, VL53L0X, MPU6050 |
-| **Research & Future Tech** | Python, Autonomous Vehicles, AI Tools, Smart Grid, EV |
+| Embedded Systems | Embedded C, STM32, Arduino, ESP32 |
+| IoT & Sensors | ESP-based IoT prototyping, sensor interfacing |
+| Simulation & Modelling | MATLAB, Simulink |
+| Renewable Energy | Solar PV systems |
+
+### 2. Working Knowledge
+| Domain | Technologies |
+|---|---|
+| Industrial Automation | PLC, SCADA, HMI, Ladder Logic, Siemens TIA Portal |
+| Electronics & Control | Power Electronics, Control Systems |
+| IoT Development | IoT Architecture, Cloud Integration |
+| Sensors | VL53L0X, MPU6050 |
+
+### 3. Currently Learning & Exploring
+| Domain | Technologies |
+|---|---|
+| Advanced Embedded Systems | ARM Cortex-M, Peripheral Drivers |
+| Real-Time Systems | FreeRTOS |
+| Programming | Python |
+| Emerging Technologies | Smart Grid, Electric Vehicles, Autonomous Systems, AI |
+
 
 ---
 
@@ -50,19 +68,6 @@ I'm an CPS Hobbyist at heart—driven by curiosity and a passion for building pr
 > AI-driven autonomous systems to modernise and unify rural farming operations.
 >
 > Pitched at **Idea Tribe 2025** (JUT · JUT-CIIE · Jharkhand Entrepreneur Association · TexMin) as Team Leader of **Team Green Bites**.
-
----
-
-### 📋 [Faculty Development Programme 2026 — BIT Mesra Notes](https://github.com/unanimesh/Faculty-Development-Program-2026---BIT-Mesra-Ranchi.-Notes)
-
-> Notes from the Faculty Development Programme on **Emerging Control & Digital Technology for Sustainable Green Systems**, organised by the Department of EEE, BIT Mesra (18–22 May 2026, Hybrid Mode).
-
----
-
-
-## 📍 Location
-
-📌 **Ranchi, Jharkhand, India**
 
 ---
 
